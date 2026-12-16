@@ -6,7 +6,12 @@ import { borrowBook, findBooks, renewBook, returnBook } from "./library.js";
 const PORT = process.env.PORT || 3000;
 
 function info() {
-  return { name: 'City Library API', version: '0.3.0', openingHours: '09:00-17:00, closed on Sundays', status: 'open' };
+  return {
+    name: "City Library API",
+    version: "0.3.0",
+    openingHours: "09:00-17:00, closed on Sundays",
+    status: "open",
+  };
 }
 
 function sendJson(response, status, body) {
